@@ -1,0 +1,13 @@
+[project]
+name = "annotation-importer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.38.32",
+    "dotenv>=0.9.9",
+    "labelbox>=6.10.0",
+    "pandas>=2.3.0",
+    "tqdm>=4.67.1",
+]
