@@ -36,8 +36,6 @@ uv pip install -r requirements.txt
 LABELBOX_API_KEY=your_api_key_here
 ```
 
-You can reuse my api key if you haven't created your own.
-
 ## Usage
 
 The tool provides two commands: `import-ds` (import from LabelBox) and `extract-ds` (convert JSON to CSV).
